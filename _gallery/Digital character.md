@@ -9,7 +9,7 @@ tags:
 target_url: /gallery/Digital character
 permalink: /gallery/Digital character
 thumbnail: images/art/Digital character/thumbnail.jpg
-date: 2019-12-01 21:35:21
+date: 2020-03-01
 columns: 3
 ---
 <div class="gallery-post columns-1">
