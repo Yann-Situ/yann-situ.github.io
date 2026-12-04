@@ -85,12 +85,12 @@ author:
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
+  phdthesis:
+    title: 'PhD Thesis'   
   journals:
     title: 'Journal Articles'    
   conferences:
-    title: 'Conference Papers'   
-  phdthesis:
-    title: 'PhD Thesis'    
+    title: 'Conference Papers'    
   preprints:
     title: 'Preprints'    
   books:

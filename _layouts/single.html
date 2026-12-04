@@ -54,7 +54,10 @@ layout: default
           {{ page.citation }}<br />
         {% endif %}
         <span style="font-size: larger">
-        {% if page.paperurl %}
+          
+        {% if page.category == 'phdthesis' and page.paperurl %}
+          <a href="{{ page.paperurl }}">Manuscript</a>
+        {% elsif page.paperurl %}
           <a href="{{ page.paperurl }}">Published Version</a>
         {% endif %}
         
